@@ -925,6 +925,9 @@ button{font-family:inherit}
 }
 .btn-back:active{transform:scale(.97)}
 
+/* hidden overlays must not sit on top of the page */
+.letter[hidden],.lightbox[hidden]{display:none}
+
 /* ---------- reveal on scroll ---------- */
 
 .reveal{
