@@ -23,18 +23,19 @@ const SPARK = {
 
   /* الصور — الترتيب هو ترتيب ظهورها */
   photos: [
-    { src: '', caption: 'أول مرة شفتك فيها' },
-    { src: '', caption: 'ضحكتك اللي بتظبط يومي' },
-    { src: '', caption: 'أي يوم عادي معاكي' },
-    { src: '', caption: 'لما نتكلم لحد الفجر' },
-    { src: '', caption: 'أول مرة قلتلك إني بحبك' },
-    { src: '', caption: 'سنة جديدة وإحنا سوا' }
+    { src: 'assets/photo-1.jpg', caption: 'حتى لو بينا مسافات… قلبي دايمًا معاكي وقريب منك ❤️' },
+    { src: 'assets/photo-2.jpg', caption: 'عايزك ليا لوحدي… إنتِ أجمل اختيار اخترته في حياتي 🤍' },
+    { src: 'assets/photo-3.jpg', caption: 'معاكي كل لحظة بتبقى سحر وحكاية ما تتنسيش ✨' },
+    { src: 'assets/photo-4.jpg', caption: 'أحلى وألطف حاجة بتفرح قلبي كل يوم 🥰' },
+    { src: 'assets/photo-5.jpg', caption: 'في حضنك بلاقي راحتي وأماني في الدنيا كلها 💜' },
+    { src: 'assets/photo-6.jpg', caption: 'أجمل سهرة عندي هي أي لحظة نقضيها سوا تحت القمر 🌙' },
+    { src: 'assets/photo-7.jpg', caption: 'إيدي في إيدك لآخر العمر… و2027 أجمل وإحنا مع بعض ❤️' }
   ],
 
-  /* الفيديوهات — نفس الحكاية: حطّ الملفات في assets وحطّ المسار */
+  /* الفيديوهات */
   videos: [
-    { src: '', caption: 'حبيت أقولك حاجة' },
-    { src: '', caption: 'ذكرى حلوة' },
-    { src: '', caption: 'سنة جديدة' }
+    { src: 'assets/video-1.mp4', caption: '' },
+    { src: 'assets/video-2.mp4', caption: '' },
+    { src: 'assets/video-3.mp4', caption: '' }
   ]
 };

@@ -89,7 +89,7 @@
 
   /* ---------- 2 · search ---------- */
 
-  var PHRASE = 'أحلى حاجة حصلتلي في 2026';
+  var PHRASE = 'أجمل حاجة دخلت بيها 2027';
   var searchScreen = $('search'), searchText = $('search-text'),
       searchCaret = $('search-caret'), resultPill = $('result-pill');
   var searchStarted = false;
