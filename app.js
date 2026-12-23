@@ -83,8 +83,36 @@
     }
   });
 
+  /* خانة التاريخ بتنسّق نفسها وهو بيكتب: 10/12/2026 */
+  function maskDate(raw) {
+    var d = digits(raw).slice(0, 8);
+    var out = d.slice(0, 2);
+    if (d.length >= 2) out += '/';
+    if (d.length > 2) out += d.slice(2, 4);
+    if (d.length >= 4) out += '/';
+    if (d.length > 4) out += d.slice(4, 8);
+    return out;
+  }
+
   gateInput.addEventListener('input', function () {
     gateError.classList.remove('show');
+    var masked = maskDate(gateInput.value);
+    if (masked !== gateInput.value) {
+      gateInput.value = masked;
+      try { gateInput.setSelectionRange(masked.length, masked.length); } catch (e) {}
+    }
+  });
+
+  /* لو مسح السلاش، بيمسح الرقم اللي قبله كمان عشان ما يعلّقش */
+  gateInput.addEventListener('keydown', function (e) {
+    if (e.key !== 'Backspace') return;
+    if (gateInput.selectionStart !== gateInput.selectionEnd) return;
+    var pos = gateInput.selectionStart, v = gateInput.value;
+    if (pos > 0 && v.charAt(pos - 1) === '/') {
+      e.preventDefault();
+      gateInput.value = maskDate(v.slice(0, pos - 2) + v.slice(pos));
+      try { gateInput.setSelectionRange(gateInput.value.length, gateInput.value.length); } catch (err) {}
+    }
   });
 
   /* ---------- 2 · search ---------- */
