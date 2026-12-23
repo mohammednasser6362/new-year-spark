@@ -103,6 +103,15 @@
     }
   });
 
+  /* شبكة أمان إضافية لمتصفحات الموبايل */
+  gateInput.addEventListener('keyup', function () {
+    var masked = maskDate(gateInput.value);
+    if (masked !== gateInput.value) {
+      gateInput.value = masked;
+      try { gateInput.setSelectionRange(masked.length, masked.length); } catch (e) {}
+    }
+  });
+
   /* لو مسح السلاش، بيمسح الرقم اللي قبله كمان عشان ما يعلّقش */
   gateInput.addEventListener('keydown', function (e) {
     if (e.key !== 'Backspace') return;
